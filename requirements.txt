@@ -1,0 +1,10 @@
+# Runtime + test dependencies, pinned to the versions this repo was verified with.
+fastapi==0.162.7
+uvicorn==0.54.0
+httpx==0.28.1
+pydantic==2.13.5
+python-dotenv==1.2.3
+pytest==9.1.1
+
+# Optional: richer PII detection via Microsoft Presidio (also needs a spaCy model).
+#   pip install presidio-analyzer
